@@ -1,0 +1,15 @@
+# Build directories
+build/
+output/
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+build.ninja
